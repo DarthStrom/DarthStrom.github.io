@@ -2,6 +2,7 @@
 layout: post
 title: "The Virtue of Simplicity"
 comments: true
+redirect_to: https://jasonduffy.com/blog/2017-02-21-simplicity/
 ---
 
 > Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it.  And to make matters worse: complexity sells better.

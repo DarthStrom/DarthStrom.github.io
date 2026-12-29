@@ -2,6 +2,7 @@
 layout: post
 title: "Swift Type Erasure"
 comments: true
+redirect_to: https://jasonduffy.com/blog/2017-07-23-type-erasure/
 ---
 
 Type Erasure is a term that I've run across a few times as I've been developing in Swift, but have never really understood (until recently) what it is or when it can be useful.  Hopefully I can change that by writing about it here!

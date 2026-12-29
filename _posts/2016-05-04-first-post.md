@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "First Post"
+redirect_to: https://jasonduffy.com/blog/2016-05-04-first-post/
 ---
 This is the first post on my blog.  Please excuse my inexperienced writing style.  Hopefully you'll find something of interest to you.
 

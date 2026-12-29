@@ -2,6 +2,7 @@
 layout: post
 title:  "Extrospective: To Pair or Not To Pair"
 comments: true
+redirect_to: https://jasonduffy.com/blog/2016-05-13-to-pair-or-not-to-pair/
 ---
 
 Intro(spective)

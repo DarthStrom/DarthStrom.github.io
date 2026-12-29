@@ -2,4 +2,7 @@ title: Holocron
 email: jasonsduffy@gmail.com
 twitter_username: DarthStrom
 github_username:  DarthStrom
-url: http://holocron.darthstrom.com
+url: https://darthstrom.github.io
+
+plugins:
+  - jekyll-redirect-from

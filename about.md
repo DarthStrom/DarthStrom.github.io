@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+redirect_to: https://jasonduffy.com/about/
 ---
 
 I am a software developer and I try to post things worth sharing here.  You can see more about my work at [darthstrom.com](https://darthstrom.com)

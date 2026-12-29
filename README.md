@@ -1,4 +1,3 @@
 # Holocron
 
-This is the blog at [holocron.darthstrom.com](http://holocron.darthstrom.com/)
-
+This was my old blog. It now redirects to [jasonduffy.com/blog](https://jasonduffy.com/blog).
